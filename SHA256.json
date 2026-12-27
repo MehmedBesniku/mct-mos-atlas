@@ -1,0 +1,56 @@
+[
+  {
+    "name": "gole-100km-mask.png",
+    "size": 1524584,
+    "sha256": "dac9e868e3bd35611ea1883248d0e94e9706d4b53571ebf06f11e833bfa2afa7",
+    "dimensions": [
+      2464,
+      2112
+    ]
+  },
+  {
+    "name": "gole-36km-atlas.png",
+    "size": 855197,
+    "sha256": "bff14dd5d23ad3bd3e682a80a16fbe19476149cb3c3cdce23996abbc919dabe5",
+    "dimensions": [
+      2640,
+      2112
+    ]
+  },
+  {
+    "name": "kusadasi-100km-mask.png",
+    "size": 1200236,
+    "sha256": "b6c46b4d7f6d3c66359c1cd446a770b02e41a9241039fb6b795adf97b7830d6c",
+    "dimensions": [
+      2464,
+      2112
+    ]
+  },
+  {
+    "name": "kusadasi-40km-atlas.png",
+    "size": 835674,
+    "sha256": "29adcd29495c40d960d4e4cf55de5f29ae8446702cd1f984828d54ad062e6c31",
+    "dimensions": [
+      2640,
+      2112
+    ]
+  },
+  {
+    "name": "sisli-100km-mask.png",
+    "size": 1046556,
+    "sha256": "fbe350e66b81592cf5279edab34fb8c4e30b1e7849c4eb9803fad7be557d2441",
+    "dimensions": [
+      2464,
+      2112
+    ]
+  },
+  {
+    "name": "sisli-40km-atlas.png",
+    "size": 989930,
+    "sha256": "dcfaba5a2fbfa1e69abb0654a7993cedbbfc9b52c57fac6aedf411cc7c9e1a5e",
+    "dimensions": [
+      2640,
+      2112
+    ]
+  }
+]
